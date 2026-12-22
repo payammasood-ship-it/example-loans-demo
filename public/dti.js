@@ -3,7 +3,7 @@
 export const MAX_DTI = 40;
 
 export function monthlyIncome(amount, frequency) {
-  return amount;
+  return frequency === 'annual' ? amount / 12 : amount;
 }
 
 export function preCheck({ income, frequency, monthlyDebt }) {
