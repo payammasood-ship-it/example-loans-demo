@@ -1,0 +1,13 @@
+{
+  "name": "example-loans-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Demo loan pre-check form. Fictional lender, fictional policy, no real applicant data.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "build": "node build.mjs",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=20" }
+}

@@ -1,0 +1,5 @@
+node_modules/
+public/build.txt
+.env
+.DS_Store
+.testmuai/

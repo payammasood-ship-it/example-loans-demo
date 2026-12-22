@@ -1,0 +1,17 @@
+* { box-sizing: border-box; }
+body { margin: 0; font: 18px/1.5 system-ui, sans-serif; color: #14213d; background: #f4f6fa; }
+.demo { margin: 0; padding: 6px 24px; background: #14213d; color: #fff; font-size: 15px; }
+header { display: flex; justify-content: space-between; padding: 18px 24px; background: #fff; border-bottom: 1px solid #d9dfea; }
+#build { color: #55607a; font-size: 15px; }
+main { max-width: 620px; margin: 36px auto; padding: 32px; background: #fff; border: 1px solid #d9dfea; border-radius: 10px; }
+h1 { margin: 0 0 4px; font-size: 30px; }
+label { display: block; margin: 18px 0 6px; font-weight: 600; }
+input, select { width: 100%; padding: 12px; font: inherit; border: 1px solid #8a94ab; border-radius: 6px; background: #fff; }
+button { width: 100%; margin-top: 26px; padding: 14px; font: inherit; font-weight: 600; color: #fff; background: #1d4ed8; border: 0; border-radius: 6px; cursor: pointer; }
+:focus-visible { outline: 3px solid #f59e0b; outline-offset: 2px; }
+#result { margin-top: 28px; padding: 20px; border-radius: 8px; background: #eef2f9; }
+#result p { margin: 0; }
+#dti { font-size: 40px; font-weight: 700; }
+#decision { font-size: 22px; font-weight: 600; }
+[data-state="continue"] #decision { color: #166534; }
+[data-state="refer"] #decision, [data-state="error"] #decision { color: #b42318; }

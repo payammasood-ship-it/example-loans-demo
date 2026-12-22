@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Example Loans | Loan pre-check</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<p class="demo">Demo app. Fictional lender. Do not enter real data.</p>
+<header><strong>Example Loans</strong><span id="build">Build: local</span></header>
+<main>
+  <h1>Loan pre-check</h1>
+  <p>See whether your application can continue online.</p>
+  <form id="loan-form" novalidate>
+    <label for="income">Income before tax ($)</label>
+    <input id="income" name="income" type="number" min="0" step="1" required>
+    <label for="frequency">Income frequency</label>
+    <select id="frequency" name="frequency">
+      <option value="monthly">Monthly</option>
+      <option value="annual">Annual</option>
+    </select>
+    <label for="debt">Monthly debt payments ($)</label>
+    <input id="debt" name="debt" type="number" min="0" step="1" required>
+    <button type="submit">Check application</button>
+  </form>
+  <section id="result" role="status" aria-live="polite" hidden>
+    <p class="label">Debt-to-income ratio</p>
+    <p id="dti"></p>
+    <p id="decision"></p>
+  </section>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>
