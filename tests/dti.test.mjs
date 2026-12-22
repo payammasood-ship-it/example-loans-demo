@@ -21,3 +21,9 @@ test('exactly 40% continues', () => {
 test('zero income is rejected', () => {
   assert.equal(preCheck({ income: 0, frequency: 'monthly', monthlyDebt: 100 }).ok, false);
 });
+
+test('KAN-4: annual income is divided by 12', () => {
+  const r = preCheck({ income: 60000, frequency: 'annual', monthlyDebt: 2500 });
+  assert.equal(r.dti, 50);
+  assert.equal(r.decision, 'Refer to underwriter');
+});
